@@ -1,41 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <radialGradient id="bg" cx="50%" cy="36%" r="78%">
-      <stop offset="0" stop-color="#16404b"/>
+    <radialGradient id="bg" cx="50%" cy="34%" r="80%">
+      <stop offset="0" stop-color="#173f4a"/>
       <stop offset="1" stop-color="#0a1c22"/>
     </radialGradient>
-    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="brass" gradientUnits="userSpaceOnUse" x1="0" y1="150" x2="0" y2="392">
       <stop offset="0" stop-color="#f3e2b6"/>
-      <stop offset=".5" stop-color="#d2b073"/>
-      <stop offset="1" stop-color="#9a7333"/>
+      <stop offset=".55" stop-color="#d2b073"/>
+      <stop offset="1" stop-color="#a27b3a"/>
     </linearGradient>
   </defs>
   <rect width="512" height="512" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="198" fill="none" stroke="#cdaa6b" stroke-opacity=".5" stroke-width="2.5"/>
-  <circle cx="256" cy="256" r="186" fill="none" stroke="#cdaa6b" stroke-opacity=".22" stroke-width="1.5"/>
-  <path d="M92 344 C170 396 320 404 420 318" fill="none" stroke="#cdaa6b" stroke-width="5" stroke-linecap="round" stroke-dasharray="1.5 15"/>
-  <circle cx="420" cy="318" r="6.5" fill="#efdcae"/>
-  <g transform="rotate(-9 256 256)">
-    <g fill="url(#brass)">
-      <!-- spiny dorsal, raked back -->
-      <path d="M330 214 C322 196 312 182 300 172 L302 204 C294 190 284 180 272 174 L276 206 C268 194 258 186 246 182 L250 214 Z"/>
-      <!-- soft dorsal -->
-      <path d="M232 214 C222 198 206 192 190 196 L200 222 Z"/>
-      <!-- forked tail -->
-      <path d="M134 250 C116 232 96 212 70 198 C84 226 88 244 92 260 C88 276 84 294 70 322 C96 308 116 288 134 270 Z"/>
-      <!-- body -->
-      <path d="M418 256 C392 222 340 204 280 206 C220 208 172 224 134 248 L134 272 C172 296 220 310 280 310 C340 310 392 292 418 256 Z"/>
-      <!-- pelvic + anal fins -->
-      <path d="M300 304 C298 322 288 334 274 338 L276 306 Z"/>
-      <path d="M210 300 C206 316 196 326 182 330 L188 298 Z"/>
-    </g>
-    <!-- gill cover -->
-    <path d="M352 220 C364 240 364 274 350 294" fill="none" stroke="#0b1e24" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
-    <!-- lateral line -->
-    <path d="M344 250 C286 246 214 250 146 258" fill="none" stroke="#0b1e24" stroke-opacity=".28" stroke-width="3.5" stroke-linecap="round"/>
-    <!-- mouth -->
-    <path d="M418 256 C408 262 398 264 388 262" fill="none" stroke="#0b1e24" stroke-opacity=".55" stroke-width="3.5" stroke-linecap="round"/>
-    <circle cx="384" cy="242" r="9.5" fill="#0b1e24"/>
-    <circle cx="386.5" cy="239.5" r="3" fill="#f6efe0"/>
+  <g fill="url(#brass)">
+    <!-- Didone capital lambda: pointed apex, hairline left, heavy right -->
+    <path d="M256 150 L276 150 L378 384 L326 384 L246 176 Z"/>
+    <path d="M256 150 L264 170 L176 384 L160 384 Z"/>
+    <!-- bracketed serifs -->
+    <path d="M132 384 H206 V392 H132 Z"/>
+    <path d="M300 384 H406 V392 H300 Z"/>
   </g>
+  <!-- flight path over the letter, ending at a destination -->
+  <path d="M92 318 C104 178 250 72 392 108" fill="none" stroke="#cdaa6b" stroke-width="5" stroke-linecap="round" stroke-dasharray="1.5 15"/>
+  <circle cx="401" cy="111" r="8.5" fill="#f1dfb2"/>
 </svg>
