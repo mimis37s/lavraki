@@ -343,5 +343,29 @@
   },
   "note": "Προσγείωση στο London City, 10 λεπτά με DLR από το ξενοδοχείο. Δωρεάν ακύρωση ως 1/3.",
   "checked": "2026-12-06"
+ },
+ {
+  "key": "LCY-2027-03-02-2027-03-06-TL",
+  "kind": "package",
+  "tag": "Ενημέρωση · London City, φθηνότερα",
+  "city": "Λονδίνο (London City)",
+  "iata": "LCY",
+  "from": "2027-03-02",
+  "to": "2027-03-06",
+  "nights": 4,
+  "airline": "KLM",
+  "direct": false,
+  "price": 222,
+  "flight_url": "https://gr.skyscanner.com/transport/flights/ath/lcy/270302/270306/?adultsv2=2&cabinclass=economy",
+  "times": "2/3 13:35 → 17:20 (στάση Άμστερνταμ) · επιστροφή 6/3 08:40 → 01:20 (μεγάλη στάση στο Άμστερνταμ)",
+  "hotel": {
+   "name": "Travelodge London City Airport",
+   "rating": null,
+   "total": 360,
+   "free_cancel": true,
+   "url": "https://www.travelodge.co.uk/hotels/294/London-City-Airport-hotel?checkIn=02%2F03%2F2027&checkOut=06%2F03%2F2027&rooms%5B0%5D%5Badults%5D=2&rooms%5B0%5D%5Bchildren%5D=0"
+  },
+  "note": "10 λεπτά με τα πόδια από το αεροδρόμιο. Ξενοδοχείο 301,96 £ (περίπου 360 €) με πλήρη επιστροφή ως τις 2/3 το μεσημέρι, από το site της Travelodge. 270 € λιγότερα για δύο από το Point A.",
+  "checked": "2026-12-06"
  }
 ]
