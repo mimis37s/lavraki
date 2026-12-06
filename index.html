@@ -45,6 +45,7 @@ main{max-width:600px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 18px)
 /* header */
 .top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:4px}
 .word{font-family:var(--serif);font-size:40px;line-height:.9;margin:0;letter-spacing:.005em}
+.word .emblem{display:block;width:46px;height:46px;border-radius:13px;margin-bottom:10px;box-shadow:0 0 0 1px rgba(205,170,107,.35)}
 .word small{display:block;font-family:var(--sans);font-size:13px;color:var(--mist);letter-spacing:.01em;margin-top:8px;line-height:1.3}
 .ppl{display:inline-grid;grid-template-columns:1fr 1fr;border:1px solid var(--hair-2);border-radius:999px;padding:3px;flex:none}
 .ppl button{border:0;background:transparent;border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:600;color:var(--mist);cursor:pointer;min-height:34px;white-space:nowrap}
@@ -193,7 +194,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 <body>
 <main>
   <header class="top">
-    <h1 class="word">Λαβράκι<small>Ταξίδια από Αθήνα, ελεγμένα ένα ένα</small></h1>
+    <h1 class="word"><img class="emblem" src="mark.svg" alt="" width="46" height="46">Λαβράκι<small>Ταξίδια από Αθήνα, ελεγμένα ένα ένα</small></h1>
     <div class="ppl" role="group" aria-label="Πόσα άτομα ταξιδεύετε">
       <button type="button" data-ppl="1">1 άτομο</button>
       <button type="button" data-ppl="2">2 άτομα</button>

@@ -1,39 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#14495a"/>
-      <stop offset="1" stop-color="#0a2630"/>
-    </linearGradient>
-    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4f6f78"/>
-      <stop offset="0.38" stop-color="#9fb7bd"/>
-      <stop offset="0.62" stop-color="#e4ecee"/>
-      <stop offset="1" stop-color="#f7fafa"/>
+    <radialGradient id="bg" cx="50%" cy="36%" r="78%">
+      <stop offset="0" stop-color="#16404b"/>
+      <stop offset="1" stop-color="#0a1c22"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e2b6"/>
+      <stop offset=".5" stop-color="#d2b073"/>
+      <stop offset="1" stop-color="#9a7333"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#sea)"/>
-  <!-- bubbles -->
-  <circle cx="98" cy="170" r="9" fill="none" stroke="#5fb7c4" stroke-width="4" opacity=".7"/>
-  <circle cx="122" cy="132" r="6" fill="none" stroke="#5fb7c4" stroke-width="3.5" opacity=".6"/>
-  <!-- spiny dorsal fin -->
-  <path d="M214 196 L222 146 L238 190 L250 138 L264 186 L276 136 L290 184 L300 144 L310 196 Z" fill="#e3a83f"/>
-  <!-- soft dorsal fin -->
-  <path d="M318 198 C332 168 360 164 378 186 L370 212 Z" fill="#c98a1b"/>
-  <!-- tail -->
-  <path d="M392 256 L462 196 C452 236 452 276 462 316 Z" fill="#4f6f78"/>
-  <!-- anal fin -->
-  <path d="M316 306 C336 336 360 336 372 318 L350 296 Z" fill="#c98a1b"/>
-  <!-- body -->
-  <path d="M72 262 C108 204 186 186 266 192 C330 197 374 222 404 256 C374 290 330 315 266 320 C186 326 108 312 72 262 Z" fill="url(#body)"/>
-  <!-- mouth -->
-  <path d="M72 262 C80 268 92 270 104 266" fill="none" stroke="#2c4a52" stroke-width="5" stroke-linecap="round"/>
-  <!-- gill cover -->
-  <path d="M168 210 C150 238 150 286 170 310" fill="none" stroke="#5d7d85" stroke-width="7" stroke-linecap="round"/>
-  <!-- lateral line -->
-  <path d="M176 244 C240 236 320 238 396 256" fill="none" stroke="#6f8f97" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>
-  <!-- pectoral fin -->
-  <path d="M190 270 C214 266 238 276 248 296 C222 298 200 290 190 270 Z" fill="#e3a83f" opacity=".9"/>
-  <!-- eye -->
-  <circle cx="122" cy="246" r="15" fill="#0a2630"/>
-  <circle cx="117" cy="241" r="5" fill="#ffffff"/>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="198" fill="none" stroke="#cdaa6b" stroke-opacity=".5" stroke-width="2.5"/>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#cdaa6b" stroke-opacity=".22" stroke-width="1.5"/>
+  <path d="M92 344 C170 396 320 404 420 318" fill="none" stroke="#cdaa6b" stroke-width="5" stroke-linecap="round" stroke-dasharray="1.5 15"/>
+  <circle cx="420" cy="318" r="6.5" fill="#efdcae"/>
+  <g transform="rotate(-9 256 256)">
+    <g fill="url(#brass)">
+      <!-- spiny dorsal, raked back -->
+      <path d="M330 214 C322 196 312 182 300 172 L302 204 C294 190 284 180 272 174 L276 206 C268 194 258 186 246 182 L250 214 Z"/>
+      <!-- soft dorsal -->
+      <path d="M232 214 C222 198 206 192 190 196 L200 222 Z"/>
+      <!-- forked tail -->
+      <path d="M134 250 C116 232 96 212 70 198 C84 226 88 244 92 260 C88 276 84 294 70 322 C96 308 116 288 134 270 Z"/>
+      <!-- body -->
+      <path d="M418 256 C392 222 340 204 280 206 C220 208 172 224 134 248 L134 272 C172 296 220 310 280 310 C340 310 392 292 418 256 Z"/>
+      <!-- pelvic + anal fins -->
+      <path d="M300 304 C298 322 288 334 274 338 L276 306 Z"/>
+      <path d="M210 300 C206 316 196 326 182 330 L188 298 Z"/>
+    </g>
+    <!-- gill cover -->
+    <path d="M352 220 C364 240 364 274 350 294" fill="none" stroke="#0b1e24" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
+    <!-- lateral line -->
+    <path d="M344 250 C286 246 214 250 146 258" fill="none" stroke="#0b1e24" stroke-opacity=".28" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- mouth -->
+    <path d="M418 256 C408 262 398 264 388 262" fill="none" stroke="#0b1e24" stroke-opacity=".55" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="384" cy="242" r="9.5" fill="#0b1e24"/>
+    <circle cx="386.5" cy="239.5" r="3" fill="#f6efe0"/>
+  </g>
 </svg>
