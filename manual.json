@@ -367,5 +367,31 @@
   },
   "note": "10 λεπτά με τα πόδια από το αεροδρόμιο. Ξενοδοχείο 301,96 £ (περίπου 360 €) με πλήρη επιστροφή ως τις 2/3 το μεσημέρι, από το site της Travelodge. 270 € λιγότερα για δύο από το Point A.",
   "checked": "2026-12-06"
+ },
+ {
+  "key": "MAD-2027-11-09-2027-11-13",
+  "kind": "package",
+  "tag": "Λαβράκι πτήσης · Νοέμβριος 2027",
+  "city": "Μαδρίτη",
+  "iata": "MAD",
+  "from": "2027-11-09",
+  "to": "2027-11-13",
+  "nights": 4,
+  "airline": "Iberia",
+  "direct": true,
+  "price": 131,
+  "typical": 227,
+  "flight_url": "https://gr.skyscanner.com/transport/flights/ath/mad/271109/271113/?adultsv2=2&cabinclass=economy&preferdirects=true",
+  "times": "9/11 15:50 → 18:50 · επιστροφή 13/11 20:00 → 00:35",
+  "hotel": {
+   "name": "Malasaña Dreams",
+   "rating": 8.8,
+   "clean": 9.1,
+   "total": 480,
+   "free_cancel": true,
+   "url": "https://www.booking.com/hotel/es/malasana-dreams-s-l.el.html?checkin=2027-11-09&checkout=2027-11-13&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR"
+  },
+  "note": "Δωρεάν ακύρωση ως 7/11/2027. Με επιστροφή 10:35 → 15:10 η πτήση πάει 141 €.",
+  "checked": "2026-12-09"
  }
 ]
