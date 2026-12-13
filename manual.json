@@ -393,5 +393,30 @@
   },
   "note": "Δωρεάν ακύρωση ως 7/11/2027. Με επιστροφή 10:35 → 15:10 η πτήση πάει 141 €.",
   "checked": "2026-12-09"
+ },
+ {
+  "key": "LON-2027-02-26-2027-02-28",
+  "kind": "package",
+  "title": "Πακέτο low cost",
+  "tag": "Πακέτο με low cost · Σαββατοκύριακο",
+  "city": "Λονδίνο",
+  "iata": "LON",
+  "from": "2027-02-26",
+  "to": "2027-02-28",
+  "nights": 2,
+  "airline": "Ryanair + easyJet",
+  "direct": true,
+  "price": 91,
+  "flight_url": "https://gr.skyscanner.com/transport/flights/ath/lond/270226/270228/?adultsv2=2&cabinclass=economy&preferdirects=true",
+  "times": "26/2 06:05 → 07:55 (Stansted) · επιστροφή 28/2 14:50 → 20:30 (από Gatwick)",
+  "hotel": {
+   "name": "Travelodge London Central Southwark",
+   "rating": null,
+   "total": 201,
+   "free_cancel": true,
+   "url": "https://www.travelodge.co.uk/hotels/342/London-Central-Southwark-hotel?checkIn=26%2F02%2F2027&checkOut=28%2F02%2F2027&rooms%5B0%5D%5Badults%5D=2&rooms%5B0%5D%5Bchildren%5D=0"
+  },
+  "note": "Ξενοδοχείο 168,98 £ (περίπου 201 €) με πλήρη επιστροφή ως τις 26/2 το μεσημέρι, 3 λεπτά από το μετρό Southwark. Στις πτήσεις συνήθως μπαίνει μόνο μικρή τσάντα.",
+  "checked": "2026-12-13"
  }
 ]
