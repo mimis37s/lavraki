@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:22+02:00",
+ "updated": "2026-12-19T00:55+02:00",
  "deals": [],
  "flights": [
   {
@@ -10,8 +10,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-LIS-2027-02-06-2027-02-14",
    "iata": "LIS",
@@ -21,11 +21,11 @@
    "direct": true,
    "id": "auto-f-LIS-2027-02-06",
    "kind": "flight",
-   "flight": "TAP απευθείας, 314 € για 2 άτομα μετ' επιστροφής",
+   "flight": "TAP απευθείας, 316 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
-   "total": 314,
-   "typical": 436,
-   "savings": 28,
+   "total": 316,
+   "typical": 429,
+   "savings": 26,
    "status": "check",
    "max_pp": 150,
    "hotel_max_night": 110,
@@ -39,7 +39,7 @@
     },
     {
      "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0602LIS14021?t=TP18018870001801896300000275ATHLIS18026388001802661000000250LISATH_eedb33b936cbbcc2bfff99b55da026de_14009&search_date=18122026&expected_price_uuid=01a28899-2a00-8030-e2f6-97c5cb5a0184&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iUNRBc5BmBkW5DQ8iL9BbA&expected_price_source=share&expected_price_currency=eur&expected_price=157"
+     "url": "https://www.aviasales.com/search/ATH0602LIS14021?t=TP18018870001801896300000275ATHLIS18026388001802661000000250LISATH_eedb33b936cbbcc2bfff99b55da026de_14009&search_date=18122026&expected_price_uuid=01a28899-2a00-8030-e2f6-97c5cb5a0184&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iUNRBc5BmBkW5DQ8iL9BbA&expected_price_source=share&expected_price_currency=eur&expected_price=158"
     }
    ]
   },
@@ -51,8 +51,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-BER-2027-01-15-2027-01-22",
    "iata": "BER",
@@ -92,8 +92,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-LIS-2027-01-07-2027-01-10",
    "iata": "LIS",
@@ -133,8 +133,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-REK-2027-03-29-2027-04-04",
    "iata": "REK",
@@ -167,47 +167,6 @@
    ]
   },
   {
-   "destination": "Δουβλίνο",
-   "city": "Δουβλίνο",
-   "from": "2027-06-01",
-   "to": "2027-06-04",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-DUB-2027-06-01-2027-06-04",
-   "iata": "DUB",
-   "sky": "dub",
-   "nights": 3,
-   "airline": "Aer Lingus",
-   "direct": true,
-   "id": "auto-f-DUB-2027-06-01",
-   "kind": "flight",
-   "flight": "Aer Lingus απευθείας, 848 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 848,
-   "typical": 1160,
-   "savings": 27,
-   "status": "normal",
-   "max_pp": 150,
-   "hotel_max_night": 110,
-   "candidate": false,
-   "alts": [],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/dub/270601/270604/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0106DUB04061?t=EI18118545001811863500000270ATHDUB18121206001812142500000245DUBATH_ed5db2893f57af5703f3f13e48f2db10_37864&search_date=18122026&expected_price_uuid=01a28724-c061-8031-6401-a06102650c9f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=la0GIgo9Mk0Ei6eYSfOcng&expected_price_source=share&expected_price_currency=eur&expected_price=424"
-    }
-   ]
-  },
-  {
    "destination": "Βερολίνο",
    "city": "Βερολίνο",
    "from": "2027-06-01",
@@ -215,8 +174,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-BER-2027-06-01-2027-06-04",
    "iata": "BER",
@@ -256,8 +215,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-MLA-2027-04-01-2027-04-04",
    "iata": "MLA",
@@ -290,53 +249,6 @@
    ]
   },
   {
-   "destination": "Βερολίνο",
-   "city": "Βερολίνο",
-   "from": "2027-03-01",
-   "to": "2027-03-04",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-BER-2027-03-01-2027-03-04",
-   "iata": "BER",
-   "sky": "ber",
-   "nights": 3,
-   "airline": "Sky Express",
-   "direct": true,
-   "id": "auto-f-BER-2027-03-01",
-   "kind": "flight",
-   "flight": "Sky Express απευθείας, 424 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 424,
-   "typical": 536,
-   "savings": 21,
-   "status": "normal",
-   "max_pp": 120,
-   "hotel_max_night": 130,
-   "candidate": false,
-   "alts": [
-    {
-     "from": "2027-03-07",
-     "to": "2027-03-09",
-     "price": 486
-    }
-   ],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/ber/270301/270304/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0103BER04031?t=GQ18039051001803912000000175ATHBER18041721001804185600000165BERATH_7a2fca11610d2b4be14c79f367d5b2dd_18989&search_date=14122026&expected_price_uuid=01a275e9-33a3-8030-6b56-5e58f7f57eef&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YpIpJuWJa436TEmJ0KhgQg&expected_price_source=share&expected_price_currency=eur&expected_price=212"
-    }
-   ]
-  },
-  {
    "destination": "Μόντρεαλ",
    "city": "Μόντρεαλ",
    "from": "2027-07-01",
@@ -344,8 +256,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-YMQ-2027-07-01-2027-07-04",
    "iata": "YMQ",
@@ -385,8 +297,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-ROM-2027-01-14-2027-01-17",
    "iata": "ROM",
@@ -419,53 +331,6 @@
    ]
   },
   {
-   "destination": "Πράγα",
-   "city": "Πράγα",
-   "from": "2027-02-15",
-   "to": "2027-02-18",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-PRG-2027-02-15-2027-02-18",
-   "iata": "PRG",
-   "sky": "prg",
-   "nights": 3,
-   "airline": "Sky Express",
-   "direct": true,
-   "id": "auto-f-PRG-2027-02-15",
-   "kind": "flight",
-   "flight": "Sky Express απευθείας, 384 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 384,
-   "typical": 466,
-   "savings": 18,
-   "status": "normal",
-   "max_pp": 90,
-   "hotel_max_night": 100,
-   "candidate": false,
-   "alts": [
-    {
-     "from": "2027-02-01",
-     "to": "2027-02-04",
-     "price": 402
-    }
-   ],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/prg/270215/270218/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH1502PRG18021?t=GQ18027036001802709600000160ATHPRG18029475001802960100000150PRGATH_4ece2f7942106f4495c8453cf7f3f7da_17149&search_date=17122026&expected_price_uuid=01a28641-2759-8030-e1e6-7cc856d0e218&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=caQP1N1yLb9NftN_QujR_A&expected_price_source=share&expected_price_currency=eur&expected_price=192"
-    }
-   ]
-  },
-  {
    "destination": "Ρώμη",
    "city": "Ρώμη",
    "from": "2027-07-01",
@@ -473,8 +338,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-ROM-2027-07-01-2027-07-04",
    "iata": "ROM",
@@ -487,8 +352,8 @@
    "flight": "XZ απευθείας, 198 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
    "total": 198,
-   "typical": 240,
-   "savings": 18,
+   "typical": 238,
+   "savings": 17,
    "status": "normal",
    "max_pp": 90,
    "hotel_max_night": 100,
@@ -507,47 +372,6 @@
    ]
   },
   {
-   "destination": "Κοπεγχάγη",
-   "city": "Κοπεγχάγη",
-   "from": "2027-08-13",
-   "to": "2027-08-16",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-CPH-2027-08-13-2027-08-16",
-   "iata": "CPH",
-   "sky": "cph",
-   "nights": 3,
-   "airline": "Aegean",
-   "direct": true,
-   "id": "auto-f-CPH-2027-08-13",
-   "kind": "flight",
-   "flight": "Aegean απευθείας, 428 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 428,
-   "typical": 514,
-   "savings": 17,
-   "status": "normal",
-   "max_pp": 120,
-   "hotel_max_night": 130,
-   "candidate": false,
-   "alts": [],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/cph/270813/270816/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH1308CPH16081?t=A318181431001818151500000200ATHCPH18183993001818414300000190CPHATH_23d25e70fbeb69d236b0cd3607635334_19151&search_date=15122026&expected_price_uuid=01a27a7e-5730-8031-6a6f-219ae47fd09f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HUSa14rYP10A0Uy-VFTwdg&expected_price_source=share&expected_price_currency=eur&expected_price=214"
-    }
-   ]
-  },
-  {
    "destination": "Ζυρίχη",
    "city": "Ζυρίχη",
    "from": "2027-04-15",
@@ -555,8 +379,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-ZRH-2027-04-15-2027-04-21",
    "iata": "ZRH",
@@ -589,47 +413,6 @@
    ]
   },
   {
-   "destination": "Πράγα",
-   "city": "Πράγα",
-   "from": "2027-05-01",
-   "to": "2027-05-04",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-PRG-2027-05-01-2027-05-04",
-   "iata": "PRG",
-   "sky": "prg",
-   "nights": 3,
-   "airline": "Sky Express",
-   "direct": true,
-   "id": "auto-f-PRG-2027-05-01",
-   "kind": "flight",
-   "flight": "Sky Express απευθείας, 334 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 334,
-   "typical": 390,
-   "savings": 14,
-   "status": "normal",
-   "max_pp": 90,
-   "hotel_max_night": 100,
-   "candidate": false,
-   "alts": [],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/prg/270501/270504/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0105PRG04051?t=GQ18091575001809163500000160ATHPRG18094257001809438300000150PRGATH_15e0f43ca5a48c97d6049ce9ccd85e64_14748&search_date=16122026&expected_price_uuid=01a27cfc-0842-8030-e3f4-4448a86b6434&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eL1me8fAEGsW_oF1E5uYLQ&expected_price_source=share&expected_price_currency=eur&expected_price=167"
-    }
-   ]
-  },
-  {
    "destination": "Κωνσταντινούπολη",
    "city": "Κωνσταντινούπολη",
    "from": "2027-01-11",
@@ -637,8 +420,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-IST-2027-01-11-2027-01-13",
    "iata": "IST",
@@ -651,7 +434,7 @@
    "flight": "Sky Express απευθείας, 172 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
    "total": 172,
-   "typical": 200,
+   "typical": 201,
    "savings": 14,
    "status": "normal",
    "max_pp": 90,
@@ -687,6 +470,141 @@
    ]
   },
   {
+   "destination": "Πράγα",
+   "city": "Πράγα",
+   "from": "2027-05-01",
+   "to": "2027-05-04",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-PRG-2027-05-01-2027-05-04",
+   "iata": "PRG",
+   "sky": "prg",
+   "nights": 3,
+   "airline": "Sky Express",
+   "direct": true,
+   "id": "auto-f-PRG-2027-05-01",
+   "kind": "flight",
+   "flight": "Sky Express απευθείας, 334 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 334,
+   "typical": 390,
+   "savings": 14,
+   "status": "normal",
+   "max_pp": 90,
+   "hotel_max_night": 100,
+   "candidate": false,
+   "alts": [],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/prg/270501/270504/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH0105PRG04051?t=GQ18091575001809163500000160ATHPRG18094257001809438300000150PRGATH_15e0f43ca5a48c97d6049ce9ccd85e64_14748&search_date=16122026&expected_price_uuid=01a27cfc-0842-8030-e3f4-4448a86b6434&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eL1me8fAEGsW_oF1E5uYLQ&expected_price_source=share&expected_price_currency=eur&expected_price=167"
+    }
+   ]
+  },
+  {
+   "destination": "Πράγα",
+   "city": "Πράγα",
+   "from": "2027-02-15",
+   "to": "2027-02-18",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-PRG-2027-02-15-2027-02-18",
+   "iata": "PRG",
+   "sky": "prg",
+   "nights": 3,
+   "airline": "Sky Express",
+   "direct": true,
+   "id": "auto-f-PRG-2027-02-15",
+   "kind": "flight",
+   "flight": "Sky Express απευθείας, 384 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 384,
+   "typical": 445,
+   "savings": 14,
+   "status": "normal",
+   "max_pp": 90,
+   "hotel_max_night": 100,
+   "candidate": false,
+   "alts": [
+    {
+     "from": "2027-02-01",
+     "to": "2027-02-04",
+     "price": 402
+    }
+   ],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/prg/270215/270218/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH1502PRG18021?t=GQ18027036001802709600000160ATHPRG18029475001802960100000150PRGATH_4ece2f7942106f4495c8453cf7f3f7da_17149&search_date=17122026&expected_price_uuid=01a28641-2759-8030-e1e6-7cc856d0e218&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=caQP1N1yLb9NftN_QujR_A&expected_price_source=share&expected_price_currency=eur&expected_price=192"
+    }
+   ]
+  },
+  {
+   "destination": "Μαδρίτη",
+   "city": "Μαδρίτη",
+   "from": "2027-01-08",
+   "to": "2027-01-14",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-MAD-2027-01-08-2027-01-14",
+   "iata": "MAD",
+   "sky": "mad",
+   "nights": 6,
+   "airline": "Aegean",
+   "direct": true,
+   "id": "auto-f-MAD-2027-01-08",
+   "kind": "flight",
+   "flight": "Aegean απευθείας, 324 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 324,
+   "typical": 375,
+   "savings": 14,
+   "status": "normal",
+   "max_pp": 150,
+   "hotel_max_night": 110,
+   "candidate": false,
+   "alts": [
+    {
+     "from": "2027-01-14",
+     "to": "2027-01-21",
+     "price": 344
+    }
+   ],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/mad/270108/270114/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH0801MAD14011?t=A317993997001799409900000230ATHMAD17999319001799947800000205MADATH_a5f5cca0bb692244ac7f421fba6ee80b_14502&search_date=13122026&expected_price_uuid=01a26eb5-3658-8030-2ab5-c6df236c0f1d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mxeN4IWTeqzyMdN39w4JDA&expected_price_source=share&expected_price_currency=eur&expected_price=162"
+    }
+   ]
+  },
+  {
    "destination": "Κωνσταντινούπολη",
    "city": "Κωνσταντινούπολη",
    "from": "2027-04-04",
@@ -694,8 +612,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-IST-2027-04-04-2027-04-08",
    "iata": "IST",
@@ -741,8 +659,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-BKK-2027-03-04-2027-03-11",
    "iata": "BKK",
@@ -752,9 +670,9 @@
    "direct": false,
    "id": "auto-f-BKK-2027-03-04",
    "kind": "flight",
-   "flight": "TR με 1 στάση, 1082 € για 2 άτομα μετ' επιστροφής",
+   "flight": "TR με 1 στάση, 1084 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
-   "total": 1082,
+   "total": 1084,
    "typical": 1220,
    "savings": 11,
    "status": "normal",
@@ -776,7 +694,7 @@
     },
     {
      "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0403BKK11031?t=TR18041409001804238400001325ATHBAHBKK18047961001804840800001045BKKSINATH_df15a7a9eb59fc1a74530a1465f4bb85_48147&search_date=18122026&expected_price_uuid=01a28985-19e9-8040-2b09-8b60c302eb3e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jBT4tHp6-FKxyVy5UMYbzw&expected_price_source=share&expected_price_currency=eur&expected_price=541"
+     "url": "https://www.aviasales.com/search/ATH0403BKK11031?t=TR18041409001804238400001325ATHBAHBKK18047961001804840800001045BKKSINATH_df15a7a9eb59fc1a74530a1465f4bb85_48147&search_date=18122026&expected_price_uuid=01a28985-19e9-8040-2b09-8b60c302eb3e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jBT4tHp6-FKxyVy5UMYbzw&expected_price_source=share&expected_price_currency=eur&expected_price=542"
     }
    ]
   },
@@ -788,8 +706,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-OPO-2027-07-01-2027-07-04",
    "iata": "OPO",
@@ -799,11 +717,11 @@
    "direct": false,
    "id": "auto-f-OPO-2027-07-01",
    "kind": "flight",
-   "flight": "Air Serbia με 1 στάση, 428 € για 2 άτομα μετ' επιστροφής",
+   "flight": "Air Serbia με 1 στάση, 430 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
-   "total": 428,
+   "total": 430,
    "typical": 480,
-   "savings": 11,
+   "savings": 10,
    "status": "normal",
    "max_pp": 150,
    "hotel_max_night": 110,
@@ -817,54 +735,7 @@
     },
     {
      "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0107OPO04071?t=JU18144159001814435700000450ATHBEGOPO18147225001814757600000465OPOBEGATH_1198b70f305d61b46b849ae148cd3117_19145&search_date=18122026&expected_price_uuid=01a28764-c495-8030-e50e-d12fdd465186&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iGW0_0srkBo7Hx06-UUYdQ&expected_price_source=share&expected_price_currency=eur&expected_price=214"
-    }
-   ]
-  },
-  {
-   "destination": "Τιφλίδα",
-   "city": "Τιφλίδα",
-   "from": "2027-02-01",
-   "to": "2027-02-04",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-TBS-2027-02-01-2027-02-04",
-   "iata": "TBS",
-   "sky": "tbs",
-   "nights": 3,
-   "airline": "Sky Express",
-   "direct": true,
-   "id": "auto-f-TBS-2027-02-01",
-   "kind": "flight",
-   "flight": "Sky Express απευθείας, 342 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 342,
-   "typical": 381,
-   "savings": 10,
-   "status": "normal",
-   "max_pp": 120,
-   "hotel_max_night": 130,
-   "candidate": false,
-   "alts": [
-    {
-     "from": "2027-02-17",
-     "to": "2027-02-23",
-     "price": 362
-    }
-   ],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/tbs/270201/270204/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0102TBS04021?t=GQ18015156001801532700000165ATHTBS18017091001801712700000180TBSATH_9abab38f245e824ba7a5e1b8114a667b_15266&search_date=16122026&expected_price_uuid=01a27f16-e5c5-8031-6f86-276bd97667bc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=70mUZRebnHtZdJqoZiR1lg&expected_price_source=share&expected_price_currency=eur&expected_price=171"
+     "url": "https://www.aviasales.com/search/ATH0107OPO04071?t=JU18144159001814435700000450ATHBEGOPO18147225001814757600000465OPOBEGATH_1198b70f305d61b46b849ae148cd3117_19145&search_date=18122026&expected_price_uuid=01a28764-c495-8030-e50e-d12fdd465186&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iGW0_0srkBo7Hx06-UUYdQ&expected_price_source=share&expected_price_currency=eur&expected_price=215"
     }
    ]
   },
@@ -876,8 +747,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-STO-2027-08-01-2027-08-04",
    "iata": "STO",
@@ -910,94 +781,6 @@
    ]
   },
   {
-   "destination": "Μαδρίτη",
-   "city": "Μαδρίτη",
-   "from": "2027-09-01",
-   "to": "2027-09-04",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-MAD-2027-09-01-2027-09-04",
-   "iata": "MAD",
-   "sky": "mad",
-   "nights": 3,
-   "airline": "Aegean",
-   "direct": true,
-   "id": "auto-f-MAD-2027-09-01",
-   "kind": "flight",
-   "flight": "Aegean απευθείας, 398 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 398,
-   "typical": 442,
-   "savings": 10,
-   "status": "normal",
-   "max_pp": 150,
-   "hotel_max_night": 110,
-   "candidate": false,
-   "alts": [],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/mad/270901/270904/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0109MAD04091?t=A318197898001819800000000230ATHMAD18200880001820104800000220MADATH_177a8045c687ec5960ca1a8a2c15bfbf_17787&search_date=15122026&expected_price_uuid=01a2788f-1db8-8030-2a22-873d2b8f310d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=A2HN28iZaBOjLQ9EkFztWg&expected_price_source=share&expected_price_currency=eur&expected_price=199"
-    }
-   ]
-  },
-  {
-   "destination": "Κοπεγχάγη",
-   "city": "Κοπεγχάγη",
-   "from": "2027-02-27",
-   "to": "2027-03-02",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-CPH-2027-02-27-2027-03-02",
-   "iata": "CPH",
-   "sky": "cph",
-   "nights": 3,
-   "airline": "SAS",
-   "direct": true,
-   "id": "auto-f-CPH-2027-02-27",
-   "kind": "flight",
-   "flight": "SAS απευθείας, 440 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 440,
-   "typical": 488,
-   "savings": 10,
-   "status": "normal",
-   "max_pp": 120,
-   "hotel_max_night": 130,
-   "candidate": false,
-   "alts": [
-    {
-     "from": "2027-02-05",
-     "to": "2027-02-07",
-     "price": 484
-    }
-   ],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/cph/270227/270302/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH2702CPH02031?t=SK18037608001803769800000210ATHCPH18039783001803993600000195CPHATH_dab1e37a381f4c0650724a0bb74042e6_19662&search_date=16122026&expected_price_uuid=01a280bf-6121-8040-6bc8-afdad9ffec2e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pFkfsfCZmXo-3K-S3VS7jA&expected_price_source=share&expected_price_currency=eur&expected_price=220"
-    }
-   ]
-  },
-  {
    "destination": "Ρώμη",
    "city": "Ρώμη",
    "from": "2027-06-14",
@@ -1005,8 +788,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-ROM-2027-06-14-2027-06-17",
    "iata": "ROM",
@@ -1039,43 +822,96 @@
    ]
   },
   {
-   "destination": "Πόρτο",
-   "city": "Πόρτο",
-   "from": "2027-08-22",
-   "to": "2027-08-25",
+   "destination": "Κοπεγχάγη",
+   "city": "Κοπεγχάγη",
+   "from": "2027-02-27",
+   "to": "2027-03-02",
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
-   "key": "ATH-OPO-2027-08-22-2027-08-25",
-   "iata": "OPO",
-   "sky": "opo",
+   "key": "ATH-CPH-2027-02-27-2027-03-02",
+   "iata": "CPH",
+   "sky": "cph",
    "nights": 3,
-   "airline": "Air Serbia",
-   "direct": false,
-   "id": "auto-f-OPO-2027-08-22",
+   "airline": "SAS",
+   "direct": true,
+   "id": "auto-f-CPH-2027-02-27",
    "kind": "flight",
-   "flight": "Air Serbia με 1 στάση, 446 € για 2 άτομα μετ' επιστροφής",
+   "flight": "SAS απευθείας, 440 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
-   "total": 446,
-   "typical": 480,
-   "savings": 7,
+   "total": 440,
+   "typical": 484,
+   "savings": 9,
    "status": "normal",
-   "max_pp": 150,
-   "hotel_max_night": 110,
+   "max_pp": 120,
+   "hotel_max_night": 130,
    "candidate": false,
-   "alts": [],
+   "alts": [
+    {
+     "from": "2027-02-05",
+     "to": "2027-02-07",
+     "price": 484
+    }
+   ],
    "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
    "links": [
     {
      "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/opo/270822/270825/?adultsv2=2&cabinclass=economy&preferdirects=false"
+     "url": "https://www.skyscanner.gr/transport/flights/ath/cph/270227/270302/?adultsv2=2&cabinclass=economy&preferdirects=true"
     },
     {
      "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH2208OPO25081?t=JU18189087001818952800000855ATHBEGOPO18192120001819240800000360OPOMADATH_e903462101ca469f92bab28b01f3d03f_19953&search_date=14122026&expected_price_uuid=01a27612-afb6-8030-2154-174a55dd2b63&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qWW_qFxXnxAPk1K57ZnH7Q&expected_price_source=share&expected_price_currency=eur&expected_price=223"
+     "url": "https://www.aviasales.com/search/ATH2702CPH02031?t=SK18037608001803769800000210ATHCPH18039783001803993600000195CPHATH_dab1e37a381f4c0650724a0bb74042e6_19662&search_date=16122026&expected_price_uuid=01a280bf-6121-8040-6bc8-afdad9ffec2e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pFkfsfCZmXo-3K-S3VS7jA&expected_price_source=share&expected_price_currency=eur&expected_price=220"
+    }
+   ]
+  },
+  {
+   "destination": "Βερολίνο",
+   "city": "Βερολίνο",
+   "from": "2027-03-01",
+   "to": "2027-03-04",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-BER-2027-03-01-2027-03-04",
+   "iata": "BER",
+   "sky": "ber",
+   "nights": 3,
+   "airline": "Sky Express",
+   "direct": true,
+   "id": "auto-f-BER-2027-03-01",
+   "kind": "flight",
+   "flight": "Sky Express απευθείας, 424 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 424,
+   "typical": 456,
+   "savings": 7,
+   "status": "normal",
+   "max_pp": 120,
+   "hotel_max_night": 130,
+   "candidate": false,
+   "alts": [
+    {
+     "from": "2027-03-07",
+     "to": "2027-03-09",
+     "price": 486
+    }
+   ],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/ber/270301/270304/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH0103BER04031?t=GQ18039051001803912000000175ATHBER18041721001804185600000165BERATH_7a2fca11610d2b4be14c79f367d5b2dd_18989&search_date=14122026&expected_price_uuid=01a275e9-33a3-8030-6b56-5e58f7f57eef&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YpIpJuWJa436TEmJ0KhgQg&expected_price_source=share&expected_price_currency=eur&expected_price=212"
     }
    ]
   },
@@ -1087,8 +923,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-IST-2027-07-01-2027-07-04",
    "iata": "IST",
@@ -1128,8 +964,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-MAD-2027-02-01-2027-02-04",
    "iata": "MAD",
@@ -1162,49 +998,49 @@
    ]
   },
   {
-   "destination": "Μαδρίτη",
-   "city": "Μαδρίτη",
-   "from": "2027-01-08",
-   "to": "2027-01-14",
+   "destination": "Τιφλίδα",
+   "city": "Τιφλίδα",
+   "from": "2027-02-01",
+   "to": "2027-02-04",
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
-   "key": "ATH-MAD-2027-01-08-2027-01-14",
-   "iata": "MAD",
-   "sky": "mad",
-   "nights": 6,
-   "airline": "Aegean",
+   "key": "ATH-TBS-2027-02-01-2027-02-04",
+   "iata": "TBS",
+   "sky": "tbs",
+   "nights": 3,
+   "airline": "Sky Express",
    "direct": true,
-   "id": "auto-f-MAD-2027-01-08",
+   "id": "auto-f-TBS-2027-02-01",
    "kind": "flight",
-   "flight": "Aegean απευθείας, 324 € για 2 άτομα μετ' επιστροφής",
+   "flight": "Sky Express απευθείας, 342 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
-   "total": 324,
-   "typical": 344,
+   "total": 342,
+   "typical": 362,
    "savings": 6,
    "status": "normal",
-   "max_pp": 150,
-   "hotel_max_night": 110,
+   "max_pp": 120,
+   "hotel_max_night": 130,
    "candidate": false,
    "alts": [
     {
-     "from": "2027-01-14",
-     "to": "2027-01-21",
-     "price": 344
+     "from": "2027-02-17",
+     "to": "2027-02-23",
+     "price": 362
     }
    ],
    "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
    "links": [
     {
      "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/mad/270108/270114/?adultsv2=2&cabinclass=economy&preferdirects=true"
+     "url": "https://www.skyscanner.gr/transport/flights/ath/tbs/270201/270204/?adultsv2=2&cabinclass=economy&preferdirects=true"
     },
     {
      "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0801MAD14011?t=A317993997001799409900000230ATHMAD17999319001799947800000205MADATH_a5f5cca0bb692244ac7f421fba6ee80b_14502&search_date=13122026&expected_price_uuid=01a26eb5-3658-8030-2ab5-c6df236c0f1d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mxeN4IWTeqzyMdN39w4JDA&expected_price_source=share&expected_price_currency=eur&expected_price=162"
+     "url": "https://www.aviasales.com/search/ATH0102TBS04021?t=GQ18015156001801532700000165ATHTBS18017091001801712700000180TBSATH_9abab38f245e824ba7a5e1b8114a667b_15266&search_date=16122026&expected_price_uuid=01a27f16-e5c5-8031-6f86-276bd97667bc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=70mUZRebnHtZdJqoZiR1lg&expected_price_source=share&expected_price_currency=eur&expected_price=171"
     }
    ]
   },
@@ -1216,8 +1052,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-MUC-2027-01-16-2027-01-21",
    "iata": "MUC",
@@ -1261,47 +1097,6 @@
    ]
   },
   {
-   "destination": "Τόκιο",
-   "city": "Τόκιο",
-   "from": "2027-04-15",
-   "to": "2027-04-21",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-TYO-2027-04-15-2027-04-21",
-   "iata": "TYO",
-   "sky": "tyoa",
-   "nights": 6,
-   "airline": "LOT",
-   "direct": false,
-   "id": "auto-f-TYO-2027-04-15",
-   "kind": "flight",
-   "flight": "LOT με 1 στάση, 1644 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 1644,
-   "typical": 1714,
-   "savings": 4,
-   "status": "normal",
-   "max_pp": 550,
-   "hotel_max_night": 120,
-   "candidate": false,
-   "alts": [],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/tyoa/270415/270421/?adultsv2=2&cabinclass=economy&preferdirects=false"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH1504TYO21041?t=LO18077976001807900500001355ATHWAWNRT18083478001808398800001210NRTWAWATH_e59726a0ab571880894e0f87b9bceae6_73556&search_date=14122026&expected_price_uuid=01a2748d-f39c-8040-6386-ae4697e50a77&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GKk7PKH8PFYoL3mKTIRx_A&expected_price_source=share&expected_price_currency=eur&expected_price=822"
-    }
-   ]
-  },
-  {
    "destination": "Φλωρεντία",
    "city": "Φλωρεντία",
    "from": "2027-02-15",
@@ -1309,8 +1104,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-FLR-2027-02-15-2027-02-19",
    "iata": "FLR",
@@ -1356,8 +1151,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-STO-2027-02-27-2027-03-02",
    "iata": "STO",
@@ -1390,43 +1185,49 @@
    ]
   },
   {
-   "destination": "Βαρκελώνη",
-   "city": "Βαρκελώνη",
-   "from": "2027-09-01",
-   "to": "2027-09-04",
+   "destination": "Μαδρίτη",
+   "city": "Μαδρίτη",
+   "from": "2027-08-01",
+   "to": "2027-08-04",
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
-   "key": "ATH-BCN-2027-09-01-2027-09-04",
-   "iata": "BCN",
-   "sky": "bcn",
+   "key": "ATH-MAD-2027-08-01-2027-08-04",
+   "iata": "MAD",
+   "sky": "mad",
    "nights": 3,
-   "airline": "Sky Express",
+   "airline": "Iberia",
    "direct": true,
-   "id": "auto-f-BCN-2027-09-01",
+   "id": "auto-f-MAD-2027-08-01",
    "kind": "flight",
-   "flight": "Sky Express απευθείας, 360 € για 2 άτομα μετ' επιστροφής",
+   "flight": "Iberia απευθείας, 354 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
-   "total": 360,
-   "typical": 374,
+   "total": 354,
+   "typical": 368,
    "savings": 4,
    "status": "normal",
    "max_pp": 150,
    "hotel_max_night": 110,
    "candidate": false,
-   "alts": [],
+   "alts": [
+    {
+     "from": "2027-08-13",
+     "to": "2027-08-16",
+     "price": 382
+    }
+   ],
    "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
    "links": [
     {
      "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/bcn/270901/270904/?adultsv2=2&cabinclass=economy&preferdirects=true"
+     "url": "https://www.skyscanner.gr/transport/flights/ath/mad/270801/270804/?adultsv2=2&cabinclass=economy&preferdirects=true"
     },
     {
      "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0109BCN04091?t=GQ18198270001819835100000195ATHBCN18200793001820093700000180BCNATH_45495fa2f39aee5f38c773d4fb07bbb5_15969&search_date=16122026&expected_price_uuid=01a27da2-a6b4-8030-ae1b-5a8c07270298&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sqHFEOoFhvKFEYPrMhKkAQ&expected_price_source=share&expected_price_currency=eur&expected_price=180"
+     "url": "https://www.aviasales.com/search/ATH0108MAD04081?t=IB18171609001817171700000240ATHMAD18173925001817409600000225MADATH_1bfcf386325cd49af59f4ee23459dacf_15741&search_date=14122026&expected_price_uuid=01a27381-8e78-8030-6f81-57c9ec72c56b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=f8m2LWUx7Yg32YoIc8wTXA&expected_price_source=share&expected_price_currency=eur&expected_price=177"
     }
    ]
   },
@@ -1438,8 +1239,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-VIE-2027-02-13-2027-02-17",
    "iata": "VIE",
@@ -1472,6 +1273,47 @@
    ]
   },
   {
+   "destination": "Βαρκελώνη",
+   "city": "Βαρκελώνη",
+   "from": "2027-09-01",
+   "to": "2027-09-04",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-BCN-2027-09-01-2027-09-04",
+   "iata": "BCN",
+   "sky": "bcn",
+   "nights": 3,
+   "airline": "Sky Express",
+   "direct": true,
+   "id": "auto-f-BCN-2027-09-01",
+   "kind": "flight",
+   "flight": "Sky Express απευθείας, 360 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 360,
+   "typical": 373,
+   "savings": 3,
+   "status": "normal",
+   "max_pp": 150,
+   "hotel_max_night": 110,
+   "candidate": false,
+   "alts": [],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/bcn/270901/270904/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH0109BCN04091?t=GQ18198270001819835100000195ATHBCN18200793001820093700000180BCNATH_45495fa2f39aee5f38c773d4fb07bbb5_15969&search_date=16122026&expected_price_uuid=01a27da2-a6b4-8030-ae1b-5a8c07270298&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sqHFEOoFhvKFEYPrMhKkAQ&expected_price_source=share&expected_price_currency=eur&expected_price=180"
+    }
+   ]
+  },
+  {
    "destination": "Μόναχο",
    "city": "Μόναχο",
    "from": "2027-02-27",
@@ -1479,8 +1321,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-MUC-2027-02-27-2027-03-02",
    "iata": "MUC",
@@ -1519,6 +1361,53 @@
    ]
   },
   {
+   "destination": "Μπανγκόκ",
+   "city": "Μπανγκόκ",
+   "from": "2027-01-08",
+   "to": "2027-01-14",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-BKK-2027-01-08-2027-01-14",
+   "iata": "BKK",
+   "sky": "bkk",
+   "nights": 6,
+   "airline": "TR",
+   "direct": false,
+   "id": "auto-f-BKK-2027-01-08",
+   "kind": "flight",
+   "flight": "TR με 1 στάση, 1276 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 1276,
+   "typical": 1314,
+   "savings": 3,
+   "status": "normal",
+   "max_pp": 550,
+   "hotel_max_night": 120,
+   "candidate": false,
+   "alts": [
+    {
+     "from": "2027-01-07",
+     "to": "2027-01-14",
+     "price": 1376
+    }
+   ],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/bkk/270108/270114/?adultsv2=2&cabinclass=economy&preferdirects=false"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH0801BKK14011?t=TR17994030001799516100001585ATHSINBKK17999577001800002400001045BKKSINATH_29201bc87a53d3e1ecb0e44f4034582a_56668&search_date=18122026&expected_price_uuid=01a2895a-ad4b-8030-eb87-3e423b071900&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-qHbM6VXxEUgp9GKIDiu8g&expected_price_source=share&expected_price_currency=eur&expected_price=638"
+    }
+   ]
+  },
+  {
    "destination": "Τιφλίδα",
    "city": "Τιφλίδα",
    "from": "2027-03-08",
@@ -1526,8 +1415,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-TBS-2027-03-08-2027-03-14",
    "iata": "TBS",
@@ -1540,7 +1429,7 @@
    "flight": "Sky Express απευθείας, 364 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
    "total": 364,
-   "typical": 375,
+   "typical": 374,
    "savings": 3,
    "status": "normal",
    "max_pp": 120,
@@ -1578,8 +1467,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-MUC-2027-09-24-2027-09-29",
    "iata": "MUC",
@@ -1612,6 +1501,47 @@
    ]
   },
   {
+   "destination": "Δουβλίνο",
+   "city": "Δουβλίνο",
+   "from": "2027-06-01",
+   "to": "2027-06-04",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-DUB-2027-06-01-2027-06-04",
+   "iata": "DUB",
+   "sky": "dub",
+   "nights": 3,
+   "airline": "Aer Lingus",
+   "direct": true,
+   "id": "auto-f-DUB-2027-06-01",
+   "kind": "flight",
+   "flight": "Aer Lingus απευθείας, 850 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 850,
+   "typical": 870,
+   "savings": 2,
+   "status": "normal",
+   "max_pp": 150,
+   "hotel_max_night": 110,
+   "candidate": false,
+   "alts": [],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/dub/270601/270604/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH0106DUB04061?t=EI18118545001811863500000270ATHDUB18121206001812142500000245DUBATH_ed5db2893f57af5703f3f13e48f2db10_37864&search_date=18122026&expected_price_uuid=01a28724-c061-8031-6401-a06102650c9f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=la0GIgo9Mk0Ei6eYSfOcng&expected_price_source=share&expected_price_currency=eur&expected_price=425"
+    }
+   ]
+  },
+  {
    "destination": "Στοκχόλμη",
    "city": "Στοκχόλμη",
    "from": "2027-03-01",
@@ -1619,8 +1549,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-STO-2027-03-01-2027-03-04",
    "iata": "STO",
@@ -1660,8 +1590,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-BRU-2027-02-15-2027-02-17",
    "iata": "BRU",
@@ -1701,8 +1631,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-ZRH-2027-02-05-2027-02-08",
    "iata": "ZRH",
@@ -1742,8 +1672,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-VIE-2027-07-20-2027-07-23",
    "iata": "VIE",
@@ -1776,53 +1706,6 @@
    ]
   },
   {
-   "destination": "Μπανγκόκ",
-   "city": "Μπανγκόκ",
-   "from": "2027-01-08",
-   "to": "2027-01-14",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-BKK-2027-01-08-2027-01-14",
-   "iata": "BKK",
-   "sky": "bkk",
-   "nights": 6,
-   "airline": "TR",
-   "direct": false,
-   "id": "auto-f-BKK-2027-01-08",
-   "kind": "flight",
-   "flight": "TR με 1 στάση, 1274 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 1274,
-   "typical": 1256,
-   "savings": null,
-   "status": "normal",
-   "max_pp": 550,
-   "hotel_max_night": 120,
-   "candidate": false,
-   "alts": [
-    {
-     "from": "2027-01-07",
-     "to": "2027-01-14",
-     "price": 1374
-    }
-   ],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/bkk/270108/270114/?adultsv2=2&cabinclass=economy&preferdirects=false"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0801BKK14011?t=TR17994030001799516100001585ATHSINBKK17999577001800002400001045BKKSINATH_29201bc87a53d3e1ecb0e44f4034582a_56668&search_date=18122026&expected_price_uuid=01a2895a-ad4b-8030-eb87-3e423b071900&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-qHbM6VXxEUgp9GKIDiu8g&expected_price_source=share&expected_price_currency=eur&expected_price=637"
-    }
-   ]
-  },
-  {
    "destination": "Λισαβόνα",
    "city": "Λισαβόνα",
    "from": "2027-07-01",
@@ -1830,8 +1713,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-LIS-2027-07-01-2027-07-04",
    "iata": "LIS",
@@ -1875,47 +1758,6 @@
    ]
   },
   {
-   "destination": "Ζυρίχη",
-   "city": "Ζυρίχη",
-   "from": "2027-01-07",
-   "to": "2027-01-13",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-ZRH-2027-01-07-2027-01-13",
-   "iata": "ZRH",
-   "sky": "zrh",
-   "nights": 6,
-   "airline": "SWISS",
-   "direct": true,
-   "id": "auto-f-ZRH-2027-01-07",
-   "kind": "flight",
-   "flight": "SWISS απευθείας, 344 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 344,
-   "typical": 336,
-   "savings": null,
-   "status": "normal",
-   "max_pp": 120,
-   "hotel_max_night": 130,
-   "candidate": false,
-   "alts": [],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/zrh/270107/270113/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0701ZRH13011?t=LX17993436001799350500000175ATHZRH17998458001799859000000160ZRHATH_bfd14148d80fa36af6fdc921af6f3b14_15340&search_date=18122026&expected_price_uuid=01a28890-6cb6-8040-2955-2e9f3588f7bc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SWDcOaI0TcpOCicISwNw5Q&expected_price_source=share&expected_price_currency=eur&expected_price=172"
-    }
-   ]
-  },
-  {
    "destination": "Πράγα",
    "city": "Πράγα",
    "from": "2027-03-01",
@@ -1923,8 +1765,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-PRG-2027-03-01-2027-03-04",
    "iata": "PRG",
@@ -1964,8 +1806,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-GVA-2027-04-30-2027-05-04",
    "iata": "GVA",
@@ -1998,6 +1840,47 @@
    ]
   },
   {
+   "destination": "Ζυρίχη",
+   "city": "Ζυρίχη",
+   "from": "2027-01-07",
+   "to": "2027-01-13",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-ZRH-2027-01-07-2027-01-13",
+   "iata": "ZRH",
+   "sky": "zrh",
+   "nights": 6,
+   "airline": "SWISS",
+   "direct": true,
+   "id": "auto-f-ZRH-2027-01-07",
+   "kind": "flight",
+   "flight": "SWISS απευθείας, 346 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 346,
+   "typical": 336,
+   "savings": null,
+   "status": "normal",
+   "max_pp": 120,
+   "hotel_max_night": 130,
+   "candidate": false,
+   "alts": [],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/zrh/270107/270113/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH0701ZRH13011?t=LX17993436001799350500000175ATHZRH17998458001799859000000160ZRHATH_bfd14148d80fa36af6fdc921af6f3b14_15340&search_date=18122026&expected_price_uuid=01a28890-6cb6-8040-2955-2e9f3588f7bc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SWDcOaI0TcpOCicISwNw5Q&expected_price_source=share&expected_price_currency=eur&expected_price=173"
+    }
+   ]
+  },
+  {
    "destination": "Δουβλίνο",
    "city": "Δουβλίνο",
    "from": "2027-01-01",
@@ -2005,8 +1888,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-DUB-2027-01-01-2027-01-04",
    "iata": "DUB",
@@ -2039,47 +1922,6 @@
    ]
   },
   {
-   "destination": "Μόντρεαλ",
-   "city": "Μόντρεαλ",
-   "from": "2027-08-01",
-   "to": "2027-08-04",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-YMQ-2027-08-01-2027-08-04",
-   "iata": "YMQ",
-   "sky": "ymqa",
-   "nights": 3,
-   "airline": "Air Canada",
-   "direct": true,
-   "id": "auto-f-YMQ-2027-08-01",
-   "kind": "flight",
-   "flight": "Air Canada απευθείας, 1802 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 1802,
-   "typical": 1736,
-   "savings": null,
-   "status": "normal",
-   "max_pp": 450,
-   "hotel_max_night": 220,
-   "candidate": false,
-   "alts": [],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/ymqa/270801/270804/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0108YMQ04081?t=AC18171222001817133240000604ATHYUL18174030001817460600000540YULATH_288b01692ea97a16a7dc5f1cc991c708_80666&search_date=13122026&expected_price_uuid=01a26f5a-df0d-8030-64e8-d1089d5b0138&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=VRYEeSr9e4pnMy53_hoMsg&expected_price_source=share&expected_price_currency=eur&expected_price=901"
-    }
-   ]
-  },
-  {
    "destination": "Μιλάνο",
    "city": "Μιλάνο",
    "from": "2027-01-23",
@@ -2087,8 +1929,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-MIL-2027-01-23-2027-01-26",
    "iata": "MIL",
@@ -2121,49 +1963,84 @@
    ]
   },
   {
-   "destination": "Τιφλίδα",
-   "city": "Τιφλίδα",
-   "from": "2027-01-02",
-   "to": "2027-01-09",
+   "destination": "Μόντρεαλ",
+   "city": "Μόντρεαλ",
+   "from": "2027-08-01",
+   "to": "2027-08-04",
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
-   "key": "ATH-TBS-2027-01-02-2027-01-09",
+   "key": "ATH-YMQ-2027-08-01-2027-08-04",
+   "iata": "YMQ",
+   "sky": "ymqa",
+   "nights": 3,
+   "airline": "Air Canada",
+   "direct": true,
+   "id": "auto-f-YMQ-2027-08-01",
+   "kind": "flight",
+   "flight": "Air Canada απευθείας, 1812 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 1812,
+   "typical": 1736,
+   "savings": null,
+   "status": "normal",
+   "max_pp": 450,
+   "hotel_max_night": 220,
+   "candidate": false,
+   "alts": [],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/ymqa/270801/270804/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH0108YMQ04081?t=AC18171222001817133240000604ATHYUL18174030001817460600000540YULATH_288b01692ea97a16a7dc5f1cc991c708_80378&search_date=18122026&expected_price_uuid=01a28b38-10f6-8030-6099-472faf0e1b4b&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=VRYEeSr9e4pnMy53_hoMsg&expected_price_source=share&expected_price_currency=eur&expected_price=906"
+    }
+   ]
+  },
+  {
+   "destination": "Τιφλίδα",
+   "city": "Τιφλίδα",
+   "from": "2027-07-01",
+   "to": "2027-07-04",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-TBS-2027-07-01-2027-07-04",
    "iata": "TBS",
    "sky": "tbs",
-   "nights": 7,
+   "nights": 3,
    "airline": "Sky Express",
    "direct": true,
-   "id": "auto-f-TBS-2027-01-02",
+   "id": "auto-f-TBS-2027-07-01",
    "kind": "flight",
-   "flight": "Sky Express απευθείας, 438 € για 2 άτομα μετ' επιστροφής",
+   "flight": "Sky Express απευθείας, 440 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
-   "total": 438,
+   "total": 440,
    "typical": 415,
    "savings": null,
    "status": "normal",
    "max_pp": 120,
    "hotel_max_night": 130,
    "candidate": false,
-   "alts": [
-    {
-     "from": "2027-01-12",
-     "to": "2027-01-19",
-     "price": 478
-    }
-   ],
+   "alts": [],
    "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
    "links": [
     {
      "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/tbs/270102/270109/?adultsv2=2&cabinclass=economy&preferdirects=true"
+     "url": "https://www.skyscanner.gr/transport/flights/ath/tbs/270701/270704/?adultsv2=2&cabinclass=economy&preferdirects=true"
     },
     {
      "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0201TBS09011?t=GQ17989236001798940700000165ATHTBS17994711001799474700000180TBSATH_23310c66032e9fa6425235d1be00f784_19669&search_date=17122026&expected_price_uuid=01a28385-13bc-8030-6336-4e9aded5fa8e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hOvIm7Ls0prblNEYunXdZA&expected_price_source=share&expected_price_currency=eur&expected_price=219"
+     "url": "https://www.aviasales.com/search/ATH0107TBS04071?t=GQ18144003001814413500000160ATHTBS18146727001814679900000180TBSATH_e855ccd611ba8f909d304e7d3024bac0_19657&search_date=16122026&expected_price_uuid=01a27ee9-80cd-8030-a5a6-3156b2718304&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rQKKTS-CpcHruvOe9xWrvA&expected_price_source=share&expected_price_currency=eur&expected_price=220"
     }
    ]
   },
@@ -2175,8 +2052,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-OPO-2027-09-01-2027-09-04",
    "iata": "OPO",
@@ -2204,7 +2081,7 @@
     },
     {
      "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0109OPO04091?t=JU18198129001819878900001220ATHBEGOPO18200952001820139000000610OPOBCNATH_424559cf92f4af3bd2c2cb8d108da9b9_22715&search_date=18122026&expected_price_uuid=01a286c7-44ef-8030-2b74-98449b7dc88a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rOyJTDLY1Uv08pbwVta9Uw&expected_price_source=share&expected_price_currency=eur&expected_price=254"
+     "url": "https://www.aviasales.com/search/ATH0109OPO04091?t=JU18198129001819878900001220ATHBEGOPO18200952001820139000000610OPOBCNATH_424559cf92f4af3bd2c2cb8d108da9b9_22715&search_date=18122026&expected_price_uuid=01a286c7-44ef-8030-2b74-98449b7dc88a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rOyJTDLY1Uv08pbwVta9Uw&expected_price_source=share&expected_price_currency=eur&expected_price=255"
     }
    ]
   },
@@ -2216,8 +2093,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-BCN-2027-08-01-2027-08-04",
    "iata": "BCN",
@@ -2257,8 +2134,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-LAX-2027-01-18-2027-01-23",
    "iata": "LAX",
@@ -2298,8 +2175,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-GVA-2027-01-07-2027-01-13",
    "iata": "GVA",
@@ -2339,8 +2216,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-BKK-2027-02-20-2027-02-25",
    "iata": "BKK",
@@ -2353,7 +2230,7 @@
    "flight": "TR με 1 στάση, 1224 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
    "total": 1224,
-   "typical": 1122,
+   "typical": 1123,
    "savings": null,
    "status": "normal",
    "max_pp": 550,
@@ -2380,8 +2257,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-FLR-2027-08-01-2027-08-04",
    "iata": "FLR",
@@ -2421,8 +2298,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-NCE-2027-02-08-2027-02-12",
    "iata": "NCE",
@@ -2462,8 +2339,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-OSL-2027-09-01-2027-09-04",
    "iata": "OSL",
@@ -2503,8 +2380,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-NYC-2027-03-25-2027-03-27",
    "iata": "NYC",
@@ -2537,47 +2414,6 @@
    ]
   },
   {
-   "destination": "Βαρκελώνη",
-   "city": "Βαρκελώνη",
-   "from": "2027-01-01",
-   "to": "2027-01-04",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-BCN-2027-01-01-2027-01-04",
-   "iata": "BCN",
-   "sky": "bcn",
-   "nights": 3,
-   "airline": "Aegean",
-   "direct": true,
-   "id": "auto-f-BCN-2027-01-01",
-   "kind": "flight",
-   "flight": "Aegean απευθείας, 448 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 448,
-   "typical": 374,
-   "savings": null,
-   "status": "normal",
-   "max_pp": 150,
-   "hotel_max_night": 110,
-   "candidate": false,
-   "alts": [],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/bcn/270101/270104/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0101BCN04011?t=A317987910001798799100000195ATHBCN17990826001799096400000170BCNATH_1590850e0fc93bd43d9b9bfd31af554b_19792&search_date=16122026&expected_price_uuid=01a27d79-71f0-8031-6c18-7274cdba9dc0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DMLfG8ghzsgazR7nPVDNzQ&expected_price_source=share&expected_price_currency=eur&expected_price=224"
-    }
-   ]
-  },
-  {
    "destination": "Μάλτα",
    "city": "Μάλτα",
    "from": "2027-01-31",
@@ -2585,8 +2421,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-MLA-2027-01-31-2027-02-04",
    "iata": "MLA",
@@ -2619,6 +2455,47 @@
    ]
   },
   {
+   "destination": "Βαρκελώνη",
+   "city": "Βαρκελώνη",
+   "from": "2027-01-01",
+   "to": "2027-01-04",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-BCN-2027-01-01-2027-01-04",
+   "iata": "BCN",
+   "sky": "bcn",
+   "nights": 3,
+   "airline": "Aegean",
+   "direct": true,
+   "id": "auto-f-BCN-2027-01-01",
+   "kind": "flight",
+   "flight": "Aegean απευθείας, 448 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 448,
+   "typical": 373,
+   "savings": null,
+   "status": "normal",
+   "max_pp": 150,
+   "hotel_max_night": 110,
+   "candidate": false,
+   "alts": [],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/bcn/270101/270104/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH0101BCN04011?t=A317987910001798799100000195ATHBCN17990826001799096400000170BCNATH_1590850e0fc93bd43d9b9bfd31af554b_19792&search_date=16122026&expected_price_uuid=01a27d79-71f0-8031-6c18-7274cdba9dc0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DMLfG8ghzsgazR7nPVDNzQ&expected_price_source=share&expected_price_currency=eur&expected_price=224"
+    }
+   ]
+  },
+  {
    "destination": "Μάλτα",
    "city": "Μάλτα",
    "from": "2027-08-01",
@@ -2626,8 +2503,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-MLA-2027-08-01-2027-08-04",
    "iata": "MLA",
@@ -2667,8 +2544,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-OSL-2027-05-01-2027-05-04",
    "iata": "OSL",
@@ -2708,8 +2585,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-PAR-2027-01-06-2027-01-08",
    "iata": "PAR",
@@ -2755,8 +2632,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-OSL-2027-04-01-2027-04-04",
    "iata": "OSL",
@@ -2766,9 +2643,9 @@
    "direct": true,
    "id": "auto-f-OSL-2027-04-01",
    "kind": "flight",
-   "flight": "SAS απευθείας, 644 € για 2 άτομα μετ' επιστροφής",
+   "flight": "SAS απευθείας, 646 € για 2 άτομα μετ' επιστροφής",
    "hotel": null,
-   "total": 644,
+   "total": 646,
    "typical": 492,
    "savings": null,
    "status": "normal",
@@ -2784,7 +2661,7 @@
     },
     {
      "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0104OSL04041?t=SK18065796001806590100000235ATHOSL18068169001806834900000240OSLATH_c193d028956af7b10cb6059909357def_28778&search_date=18122026&expected_price_uuid=01a2874d-6555-8030-69f4-0bc179f2fc75&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2MMmo_eGQS_jmXTH_MlggA&expected_price_source=share&expected_price_currency=eur&expected_price=322"
+     "url": "https://www.aviasales.com/search/ATH0104OSL04041?t=SK18065796001806590100000235ATHOSL18068169001806834900000240OSLATH_c193d028956af7b10cb6059909357def_28778&search_date=18122026&expected_price_uuid=01a2874d-6555-8030-69f4-0bc179f2fc75&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2MMmo_eGQS_jmXTH_MlggA&expected_price_source=share&expected_price_currency=eur&expected_price=323"
     }
    ]
   },
@@ -2796,8 +2673,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-VIE-2027-01-20-2027-01-22",
    "iata": "VIE",
@@ -2837,8 +2714,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-HEL-2027-01-01-2027-01-04",
    "iata": "HEL",
@@ -2878,8 +2755,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-VCE-2027-01-01-2027-01-04",
    "iata": "VCE",
@@ -2912,6 +2789,129 @@
    ]
   },
   {
+   "destination": "Κοπεγχάγη",
+   "city": "Κοπεγχάγη",
+   "from": "2027-08-13",
+   "to": "2027-08-16",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-CPH-2027-08-13-2027-08-16",
+   "iata": "CPH",
+   "sky": "cph",
+   "nights": 3,
+   "airline": "Aegean",
+   "direct": true,
+   "id": "auto-f-CPH-2027-08-13",
+   "kind": "flight",
+   "flight": "Aegean απευθείας, 428 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 428,
+   "typical": 428,
+   "savings": null,
+   "status": "normal",
+   "max_pp": 120,
+   "hotel_max_night": 130,
+   "candidate": false,
+   "alts": [],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/cph/270813/270816/?adultsv2=2&cabinclass=economy&preferdirects=true"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH1308CPH16081?t=A318181431001818151500000200ATHCPH18183993001818414300000190CPHATH_23d25e70fbeb69d236b0cd3607635334_19151&search_date=15122026&expected_price_uuid=01a27a7e-5730-8031-6a6f-219ae47fd09f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HUSa14rYP10A0Uy-VFTwdg&expected_price_source=share&expected_price_currency=eur&expected_price=214"
+    }
+   ]
+  },
+  {
+   "destination": "Πόρτο",
+   "city": "Πόρτο",
+   "from": "2027-08-22",
+   "to": "2027-08-25",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-OPO-2027-08-22-2027-08-25",
+   "iata": "OPO",
+   "sky": "opo",
+   "nights": 3,
+   "airline": "Air Serbia",
+   "direct": false,
+   "id": "auto-f-OPO-2027-08-22",
+   "kind": "flight",
+   "flight": "Air Serbia με 1 στάση, 446 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 446,
+   "typical": 446,
+   "savings": null,
+   "status": "normal",
+   "max_pp": 150,
+   "hotel_max_night": 110,
+   "candidate": false,
+   "alts": [],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/opo/270822/270825/?adultsv2=2&cabinclass=economy&preferdirects=false"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH2208OPO25081?t=JU18189087001818952800000855ATHBEGOPO18192120001819240800000360OPOMADATH_e903462101ca469f92bab28b01f3d03f_19953&search_date=14122026&expected_price_uuid=01a27612-afb6-8030-2154-174a55dd2b63&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qWW_qFxXnxAPk1K57ZnH7Q&expected_price_source=share&expected_price_currency=eur&expected_price=223"
+    }
+   ]
+  },
+  {
+   "destination": "Τόκιο",
+   "city": "Τόκιο",
+   "from": "2027-04-15",
+   "to": "2027-04-21",
+   "exact": true,
+   "people": 2,
+   "lowcost": false,
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
+   "auto": true,
+   "key": "ATH-TYO-2027-04-15-2027-04-21",
+   "iata": "TYO",
+   "sky": "tyoa",
+   "nights": 6,
+   "airline": "LOT",
+   "direct": false,
+   "id": "auto-f-TYO-2027-04-15",
+   "kind": "flight",
+   "flight": "LOT με 1 στάση, 1644 € για 2 άτομα μετ' επιστροφής",
+   "hotel": null,
+   "total": 1644,
+   "typical": 1644,
+   "savings": null,
+   "status": "normal",
+   "max_pp": 550,
+   "hotel_max_night": 120,
+   "candidate": false,
+   "alts": [],
+   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
+   "links": [
+    {
+     "label": "Πτήση (Skyscanner)",
+     "url": "https://www.skyscanner.gr/transport/flights/ath/tyoa/270415/270421/?adultsv2=2&cabinclass=economy&preferdirects=false"
+    },
+    {
+     "label": "Η ίδια τιμή (Aviasales)",
+     "url": "https://www.aviasales.com/search/ATH1504TYO21041?t=LO18077976001807900500001355ATHWAWNRT18083478001808398800001210NRTWAWATH_e59726a0ab571880894e0f87b9bceae6_73556&search_date=14122026&expected_price_uuid=01a2748d-f39c-8040-6386-ae4697e50a77&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GKk7PKH8PFYoL3mKTIRx_A&expected_price_source=share&expected_price_currency=eur&expected_price=822"
+    }
+   ]
+  },
+  {
    "destination": "Τόκιο",
    "city": "Τόκιο",
    "from": "2027-02-06",
@@ -2919,8 +2919,8 @@
    "exact": true,
    "people": 2,
    "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T00:55+02:00",
    "auto": true,
    "key": "ATH-TYO-2027-02-06-2027-02-14",
    "iata": "TYO",
@@ -2951,53 +2951,12 @@
      "url": "https://www.aviasales.com/search/ATH0602TYO14021?t=ET18019239001802028300001320ATHADDNRT18026370001802698500001445NRTADDATH_c171d528305ff0faaecdbf43d0373564_76580&search_date=12122026&expected_price_uuid=01a26b1b-dd36-8030-eeed-34179dc4dff5&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=N9lg4UVufei5Pfyv309VIA&expected_price_source=share&expected_price_currency=eur&expected_price=856"
     }
    ]
-  },
-  {
-   "destination": "Μόντρεαλ",
-   "city": "Μόντρεαλ",
-   "from": "2027-05-01",
-   "to": "2027-05-04",
-   "exact": true,
-   "people": 2,
-   "lowcost": false,
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T21:22+02:00",
-   "auto": true,
-   "key": "ATH-YMQ-2027-05-01-2027-05-04",
-   "iata": "YMQ",
-   "sky": "ymqa",
-   "nights": 3,
-   "airline": "Air Canada",
-   "direct": true,
-   "id": "auto-f-YMQ-2027-05-01",
-   "kind": "flight",
-   "flight": "Air Canada απευθείας, 1718 € για 2 άτομα μετ' επιστροφής",
-   "hotel": null,
-   "total": 1718,
-   "typical": 1718,
-   "savings": null,
-   "status": "normal",
-   "max_pp": 450,
-   "hotel_max_night": 220,
-   "candidate": false,
-   "alts": [],
-   "source": "Αυτόματος έλεγχος · τιμές που βρέθηκαν τις τελευταίες 48 ώρες",
-   "links": [
-    {
-     "label": "Πτήση (Skyscanner)",
-     "url": "https://www.skyscanner.gr/transport/flights/ath/ymqa/270501/270504/?adultsv2=2&cabinclass=economy&preferdirects=true"
-    },
-    {
-     "label": "Η ίδια τιμή (Aviasales)",
-     "url": "https://www.aviasales.com/search/ATH0105YMQ04051?t=AC18091734001809184440000604ATHYUL18094542001809511800000540YULATH_3bcb910ec04fe2e8628949826944ecc7_76916&search_date=13122026&expected_price_uuid=01a26f3b-b13f-8030-618e-9620d582e5ad&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=VRYEeSr9e4pnMy53_hoMsg&expected_price_source=share&expected_price_currency=eur&expected_price=859"
-    }
-   ]
   }
  ],
  "stats": {
   "routes": 45,
   "months": 9,
-  "priced_trips": 110,
+  "priced_trips": 109,
   "errors": 0,
   "hotels": false
  }
